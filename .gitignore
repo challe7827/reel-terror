@@ -1,0 +1,14 @@
+# Roblox / Rojo build outputs
+# Keep the ready-to-open place in the repository; ignore other builds.
+Reel Terror.rbxlx
+*.rbxm
+*.rbxl
+!Reel Terror.rbxl
+
+# Local tooling and credentials
+.rojo
+.vscode
+.DS_Store
+.env
+*.pem
+*.key
